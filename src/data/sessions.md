@@ -9,6 +9,12 @@ This file contains all Demos Anon sessions. To add a new session:
 
 ---
 
+## Session 71
+
+- [Fintan Parsons](https://www.linkedin.com/in/fintan-parsons-548773207/) talked about self-replicating machines and cellular automata.
+- [Alex O'Sullivan](https://www.linkedin.com/in/akosullivan/) demoed his DIY rocket data logger and talked about how (not) to build a missile.
+- [Aris Sokianos](https://www.linkedin.com/in/arissokianos/) demoed a pocket-sized, Linux-powered e-reader he made himself ([blog](https://blog.arisamiga.rocks/post/ebook/)).
+
 ## Session 70 - Spooky Cybersecurity Week
 
 - [Jakub Janoska](https://www.linkedin.com/in/jakub-janoska-19a7b8313/) demoed a CLI toolkit that lets offensive security researchers automate their workflows with AI, tackling the challenges specific to black-box (no code) testing.
